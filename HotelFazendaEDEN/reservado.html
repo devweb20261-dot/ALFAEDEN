@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reserva Confirmada</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(0, 145, 56);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+}
+
+/* ANIMAÇÃO DE ENTRADA */
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    max-width:400px;
+
+    animation: aparecer 0.8s ease;
+}
+
+/* ÍCONE ANIMADO */
+.icone{
+    font-size:60px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{ transform: scale(1); }
+    50%{ transform: scale(1.2); }
+    100%{ transform: scale(1); }
+}
+
+/* TEXTO */
+.card p{
+    font-size:18px;
+    color:#333;
+    margin:20px 0 30px;
+}
+
+/* BOTÃO */
+.botao{
+    background:#0f9b0f;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* HOVER DO BOTÃO */
+.botao:hover{
+    background:#0c7c0c;
+    transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="icone">✅</div>
+    <p><strong>Reservado, muito obrigado por reservar conosco!</strong></p>
+
+    <a href="hotelfazenda.html"><button class="botao" onclick="voltarInicio()">
+        Voltar para o início
+    </button></a>
+</div>
+
+<script>
+function voltarInicio(){
+    window.location.href = "index.html"; // troque se necessário
+}
+</script>
+
+</body>
+</html>
